@@ -47,3 +47,7 @@ rm -f "setup.sh" && curl -O "https://raw.githubusercontent.com/AKPR2007/WinDroiD
 
 
 3. Paste code in Termux and press enter
+
+4.Wait for installation to finish
+
+5.To start machine type ./win7 in Termux and enter
