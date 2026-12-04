@@ -19,3 +19,6 @@ Nethunter KeX
 https://store.nethunter.com/repo/com.offsec.nethunter.kex_11407306.apk
 
 
+(optional) Hacker's Keyboard 
+
+https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard&hl=en&gl=US
