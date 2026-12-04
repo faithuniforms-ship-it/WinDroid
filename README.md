@@ -34,3 +34,8 @@ Android 7.x+
 Fresh installation of termux from our source/F-Droid (play store version will not work)
 
 [optional] bluetooth keyboard and mouse (for better use experience)
+
+
+Tutorial
+1.Open Termux
+
