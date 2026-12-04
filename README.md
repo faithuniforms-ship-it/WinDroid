@@ -56,4 +56,6 @@ rm -f "setup.sh" && curl -O "https://raw.githubusercontent.com/AKPR2007/WinDroiD
 
 7.Type 127.0.0.1 in address and 5903 in port
 
+8.Click connect and enjoy
+
 
