@@ -13,3 +13,9 @@ You need to download Termux from the following link. Google Play version of Term
 
 
 https://f-droid.org/repo/com.termux_1022.apk
+
+Nethunter KeX 
+
+https://store.nethunter.com/repo/com.offsec.nethunter.kex_11407306.apk
+
+
