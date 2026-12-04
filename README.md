@@ -10,3 +10,4 @@ Required apps
 Termux
 
 You need to download Termux from the following link. Google Play version of Termux is deprecated and will not work
+https://f-droid.org/repo/com.termux_1022.apk
