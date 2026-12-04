@@ -1,1 +1,12 @@
 # Welcome to WinDroid
+This code allows you to run a lite & stable version of "Microsoft Windows 7" on your nonrooted android phone via the use of Termux & Qemu-Package. The code is still in development progress so you might occur potential slowdowns & crashes. If something like this occurs to you feel free to submit an issue in the Issues Tab
+
+Latest Version 1.7 [tested]
+
+installation time 15-45 mins (depending on device and internet speed)
+
+Installation TUTORIAL
+Required apps
+Termux
+
+You need to download Termux from the following link. Google Play version of Termux is deprecated and will not work
