@@ -22,3 +22,15 @@ https://store.nethunter.com/repo/com.offsec.nethunter.kex_11407306.apk
 (optional) Hacker's Keyboard 
 
 https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard&hl=en&gl=US
+
+
+Minimum requirements for android device
+Android 7.x+
+
+3gb of ram (4+gb recommended)
+
+5gb of free storage space (8+gb recommended)
+
+Fresh installation of termux from our source/F-Droid (play store version will not work)
+
+[optional] bluetooth keyboard and mouse (for better use experience)
