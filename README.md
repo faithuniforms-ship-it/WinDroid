@@ -58,4 +58,11 @@ rm -f "setup.sh" && curl -O "https://raw.githubusercontent.com/AKPR2007/WinDroiD
 
 8.Click connect and enjoy
 
+Execute code
+rm -f "setup.sh" && curl -O "https://raw.githubusercontent.com/AKPR2007/WinDroiD/main/setup.sh" && chmod +x setup.sh && ./setup.sh
+
+You will need to grant storage permission to termux when a pop up comes up (if you haven't setup storage already)
+
+When the setting up is completed you should see a output like this setting up is finished now run './win7' to start windows 7!
+
 
