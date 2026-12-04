@@ -37,5 +37,7 @@ Fresh installation of termux from our source/F-Droid (play store version will no
 
 
 Tutorial
+
+
 1.Open Termux
 
