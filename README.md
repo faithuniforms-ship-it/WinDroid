@@ -53,3 +53,7 @@ rm -f "setup.sh" && curl -O "https://raw.githubusercontent.com/AKPR2007/WinDroiD
 5.To start machine type ./win7 in Termux and enter
 
 6.Open NetHunter KeX
+
+7.Type 127.0.0.1 in address and 5903 in port
+
+
