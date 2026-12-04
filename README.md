@@ -41,3 +41,7 @@ Tutorial
 
 1.Open Termux
 
+2. Copy code
+
+rm -f "setup.sh" && curl -O "https://raw.githubusercontent.com/AKPR2007/WinDroiD/main/setup.sh" && chmod +x setup.sh && ./setup.sh
+
